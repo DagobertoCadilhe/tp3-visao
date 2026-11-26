@@ -1,0 +1,11 @@
+# Python 3.11 (MetaDrive exige < 3.12)
+numpy>=1.26,<2
+opencv-python>=4.8,<5
+matplotlib>=3.8
+scikit-learn>=1.4
+pandas>=2.1
+tensorflow>=2.16,<2.20
+metadrive-simulator==0.4.3
+gymnasium>=1.0
+highway-env>=1.10
+simple-pid>=2.0

@@ -1,0 +1,16 @@
+# Ambientes virtuais
+.venv*/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Gerados pelo Ex3 (grandes)
+ex3/saida/*.npz
+ex3/saida/*.keras
+
+# Editor / sistema
+.vscode/
+Thumbs.db
+desktop.ini
